@@ -1,5 +1,6 @@
 # 📄 Simple Document RAG
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Render-46E3B7?logo=render&logoColor=black)](https://rag-system-70da.onrender.com)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-App-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![LangChain](https://img.shields.io/badge/LangChain-RAG-1C3C3C)](https://www.langchain.com/)
@@ -8,6 +9,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A lightweight, grounded **Retrieval-Augmented Generation (RAG)** web application built with **Streamlit**, **LangChain**, **ChromaDB**, local **HuggingFace** sentence embeddings, and **Groq** LLMs. Upload any text-based PDF and ask questions with page-level citations (`[Page X]`) and inspectable source chunks.
+
+🚀 **Live Demo:** [https://rag-system-70da.onrender.com](https://rag-system-70da.onrender.com) *(Render free instances may take a few seconds to wake up on the first visit.)*
 
 ---
 
